@@ -1,0 +1,462 @@
+{
+  "trips": [
+    {
+      "id": "1359807f-e172-451c-8194-c3787c7e5262",
+      "destination": "japan",
+      "start_date": "2026-10-20",
+      "end_date": "2026-10-30",
+      "travelers": 1,
+      "budget": "100000",
+      "interests": [
+        "Beaches"
+      ],
+      "days": [
+        {
+          "day": 1,
+          "title": "Day 1: Arrival in Tokyo and Shinjuku Orientation",
+          "activities": [
+            "Arrive at Narita or Haneda Airport, clear immigration, and activate your Japan Rail Pass and Suica card for seamless travel.",
+            "Check into your hotel in Shinjuku and take a short orientation walk around the neon-lit streets of Kabukicho and Omoide Yokocho.",
+            "Enjoy a welcome dinner at a local izakaya in Omoide Yokocho, trying yakitori and sake while soaking in the nostalgic atmosphere.",
+            "Visit the Tokyo Metropolitan Government Building's free observation deck for panoramic night views of the city skyline.",
+            "Stroll through the bustling Shinjuku Station area to get familiar with train lines and shopping options for the trip ahead."
+          ]
+        },
+        {
+          "day": 2,
+          "title": "Day 2: Tokyo's Historic Asakusa and Sumida River",
+          "activities": [
+            "Start early at Senso-ji Temple in Asakusa, walking through the iconic Kaminarimon Gate and Nakamise-dori shopping street.",
+            "Explore the Asakusa Culture Tourist Information Center for a free observation deck view of the temple and Sumida River.",
+            "Take a relaxing Sumida River cruise from Asakusa to Hamarikyu Gardens, enjoying skyline views and a traditional Japanese garden stop.",
+            "Lunch on fresh seafood and monjayaki at a local restaurant in Tsukishima, a short walk from the river.",
+            "Wander through the Tokyo Skytree Town complex in the evening, ascending to the observation deck for sunset views over the city."
+          ]
+        },
+        {
+          "day": 3,
+          "title": "Day 3: Shibuya, Harajuku, and Omotesando Trends",
+          "activities": [
+            "Experience the famous Shibuya Crossing scramble, then visit the Shibuya Sky observation deck for morning city views.",
+            "Explore the backstreets of Harajuku, including Takeshita Street for quirky fashion and crepes, and Cat Street for vintage shops.",
+            "Visit the serene Meiji Jingu Shrine, walking through the forested approach and participating in a traditional purification ritual.",
+            "Have lunch at a themed cafe in Omotesando, such as a Kawaii Monster Cafe or a traditional soba shop.",
+            "Spend the afternoon browsing high-end boutiques and art galleries along Omotesando Avenue, ending with a visit to the Nezu Museum garden."
+          ]
+        },
+        {
+          "day": 4,
+          "title": "Day 4: Day Trip to Kamakura's Temples and Beach",
+          "activities": [
+            "Take an early train to Kamakura and visit the Great Buddha at Kotoku-in Temple, a iconic 13th-century bronze statue.",
+            "Explore Hase-dera Temple with its thousands of statues and panoramic views of Sagami Bay.",
+            "Walk to Yuigahama Beach for a relaxing seaside stroll, dip your toes in the water, and enjoy a beachside lunch of shirasu-don (whitebait bowl).",
+            "Hike the Daibutsu Hiking Trail from Jochi-ji to Genjiyama Park, offering forest paths and ocean glimpses.",
+            "Return to Tokyo in the evening and enjoy a casual ramen dinner in Shinjuku's Omoide Yokocho or a local chain like Ichiran."
+          ]
+        },
+        {
+          "day": 5,
+          "title": "Day 5: Tokyo's Ueno, Yanaka, and Akihabara",
+          "activities": [
+            "Begin at Ueno Park, visiting the Tokyo National Museum to see samurai swords, ukiyo-e prints, and Buddhist art.",
+            "Wander through the nostalgic Yanaka Ginza shopping street, sampling street food like menchi-katsu and taiyaki.",
+            "Visit Nezu Shrine, one of Tokyo's oldest, with its beautiful red torii gates and serene garden.",
+            "Explore Akihabara's Electric Town, browsing anime, manga, and electronics shops, and trying your luck at a claw machine arcade.",
+            "End the day with a themed dinner at a maid cafe or a retro game bar in Akihabara."
+          ]
+        },
+        {
+          "day": 6,
+          "title": "Day 6: Travel to Kyoto and Gion Evening Stroll",
+          "activities": [
+            "Take the Shinkansen from Tokyo to Kyoto, enjoying views of Mount Fuji on the way (sit on the right side).",
+            "Check into your Kyoto hotel and have a traditional obanzai lunch near Kyoto Station.",
+            "Visit Fushimi Inari Taisha Shrine, hiking part of the thousands of vermilion torii gates up Mount Inari.",
+            "Stroll through the historic Gion district at dusk, keeping an eye out for geisha and maiko heading to appointments.",
+            "Enjoy a kaiseki dinner in Gion, savoring seasonal Kyoto cuisine in a traditional setting."
+          ]
+        },
+        {
+          "day": 7,
+          "title": "Day 7: Kyoto's Arashiyama and Kinkaku-ji",
+          "activities": [
+            "Start early at Arashiyama Bamboo Grove, walking through the towering stalks before the crowds arrive.",
+            "Visit Tenryu-ji Temple and its beautiful Zen garden, a UNESCO World Heritage site.",
+            "Cross the Togetsukyo Bridge and enjoy a boat ride on the Hozugawa River or a rickshaw tour through the district.",
+            "Have lunch at a riverside restaurant serving yudofu (tofu hot pot) or matcha soba.",
+            "Take a bus to Kinkaku-ji (Golden Pavilion), admiring the gold-leafed temple reflecting in the mirror pond.",
+            "Return to central Kyoto and explore Nishiki Market for food souvenirs and snacks."
+          ]
+        },
+        {
+          "day": 8,
+          "title": "Day 8: Day Trip to Nara's Deer Park and Temples",
+          "activities": [
+            "Take a train to Nara and visit Nara Park, feeding the friendly bowing deer with shika senbei crackers.",
+            "Explore Todai-ji Temple, home to a massive bronze Buddha statue and towering wooden structures.",
+            "Walk to Kasuga Taisha Shrine, famous for its thousands of stone and bronze lanterns.",
+            "Have lunch at a local restaurant serving kakinoha-zushi (persimmon leaf sushi) or miwa somen noodles.",
+            "Visit Isuien Garden and Neiraku Museum for a tranquil escape with borrowed scenery of Todai-ji's gate.",
+            "Return to Kyoto and enjoy a relaxed evening at Kyoto Station's Ramen Street or a sake tasting bar."
+          ]
+        },
+        {
+          "day": 9,
+          "title": "Day 9: Travel to Osaka and Beach Day at Suma",
+          "activities": [
+            "Take a train from Kyoto to Osaka, then continue to Suma Beach in Kobe for a relaxing day by the sea.",
+            "Swim or sunbathe at Suma Beach, one of the closest sandy beaches to Osaka, with views of Akashi Kaikyo Bridge.",
+            "Visit Suma Aqualife Park to see dolphins, sea turtles, and other marine life.",
+            "Enjoy a seafood lunch at a beachside restaurant, trying grilled squid or takoyaki.",
+            "Return to Osaka in the evening and explore the lively Dotonbori district, sampling street food like takoyaki and okonomiyaki.",
+            "Check into your Osaka hotel and rest after a day in the sun."
+          ]
+        },
+        {
+          "day": 10,
+          "title": "Day 10: Osaka's Culture and Kuromon Market",
+          "activities": [
+            "Start at Osaka Castle, touring the museum and enjoying views from the observation deck.",
+            "Visit Kuromon Ichiba Market for a foodie walking tour, tasting fresh seafood, wagyu skewers, and fruit.",
+            "Explore the retro Shinsekai district, riding the Tsutenkaku Tower and trying kushikatsu (deep-fried skewers).",
+            "Take a river cruise on the Tombori River, learning about Osaka's history and seeing the city from the water.",
+            "Spend the evening in Umeda, visiting the Floating Garden Observatory for sunset views and shopping in the underground malls."
+          ]
+        },
+        {
+          "day": 11,
+          "title": "Day 11: Departure from Kansai Airport",
+          "activities": [
+            "Enjoy a final Japanese breakfast at your hotel or a local cafe, trying tamago sando or a traditional set meal.",
+            "Visit the Osaka Museum of Housing and Living to see a reconstructed Edo-period townscape.",
+            "Do last-minute souvenir shopping at Osaka Station's Character Street or Daimaru department store.",
+            "Take the Nankai Rapi:t express train to Kansai International Airport, allowing plenty of time for check-in.",
+            "Depart from Kansai International Airport, ending your Japan beach and culture adventure."
+          ]
+        }
+      ],
+      "created_at": "2026-09-11T00:03:04.377424"
+    },
+    {
+      "id": "d2e3fbd7-cfcd-405c-9768-973dd21586d8",
+      "destination": "korea",
+      "start_date": "2026-10-24",
+      "end_date": "2026-10-30",
+      "travelers": 1,
+      "budget": "100000",
+      "interests": [
+        "FOOD",
+        "BEACHES"
+      ],
+      "days": [
+        {
+          "day": 1,
+          "title": "Day 1: Arrival in Seoul and Myeongdong Street Food",
+          "activities": [
+            "Arrive at Incheon International Airport, pick up a T-money card and pocket Wi-Fi, then take the AREX express train to Seoul Station.",
+            "Check into a budget-friendly guesthouse in Myeongdong and freshen up.",
+            "Explore Myeongdong Street Food Alley: sample tteokbokki, tornado potato, and egg bread.",
+            "Visit Myeongdong Cathedral for a quiet break and city views.",
+            "Enjoy a Korean BBQ dinner in Myeongdong (try pork belly and kimchi stew)."
+          ]
+        },
+        {
+          "day": 2,
+          "title": "Day 2: Gwangjang Market and Royal Palace",
+          "activities": [
+            "Start with breakfast at Gwangjang Market: try mayak gimbap and mungbean pancakes.",
+            "Tour Gyeongbokgung Palace and watch the changing of the guard.",
+            "Visit the National Folk Museum of Korea inside the palace grounds.",
+            "Lunch at Tosokchon for ginseng chicken soup.",
+            "Walk through Bukchon Hanok Village and enjoy a traditional tea at a hanok cafe."
+          ]
+        },
+        {
+          "day": 3,
+          "title": "Day 3: Hongdae Street Food and Nightlife",
+          "activities": [
+            "Brunch at a trendy cafe in Hongdae (try croffles and dalgona coffee).",
+            "Explore Hongdae Free Market (if Saturday) or browse indie shops.",
+            "Visit the Trick Eye Museum for fun photo ops.",
+            "Dinner at a Korean fried chicken and beer (chimaek) spot in Hongdae.",
+            "Experience Hongdae's busking scene and nightlife."
+          ]
+        },
+        {
+          "day": 4,
+          "title": "Day 4: Busan Arrival and Haeundae Beach",
+          "activities": [
+            "Take KTX train from Seoul to Busan (about 2.5 hours).",
+            "Check into a guesthouse near Haeundae Beach.",
+            "Relax on Haeundae Beach and walk along the shoreline.",
+            "Visit the Busan Aquarium (SEA LIFE) for marine life.",
+            "Dinner at a seafood market near the beach: try raw fish (hoe) and shellfish."
+          ]
+        },
+        {
+          "day": 5,
+          "title": "Day 5: Gamcheon Culture Village and Jagalchi Market",
+          "activities": [
+            "Explore Gamcheon Culture Village: colorful houses, street art, and cafes.",
+            "Lunch at a local spot in Gamcheon for bibim guksu (spicy cold noodles).",
+            "Visit Jagalchi Fish Market and try fresh sashimi or grilled shellfish.",
+            "Walk through BIFF Square and try street food like seed hotteok.",
+            "Evening stroll at Gwangalli Beach with views of Gwangan Bridge."
+          ]
+        },
+        {
+          "day": 6,
+          "title": "Day 6: Gyeongju Day Trip and Return to Seoul",
+          "activities": [
+            "Take a day trip to Gyeongju from Busan (1 hour by KTX).",
+            "Visit Bulguksa Temple and Seokguram Grotto (UNESCO sites).",
+            "Lunch in Gyeongju for ssambap (rice wraps) or Hwangnam bread.",
+            "Explore Daereungwon Tomb Complex and Cheomseongdae Observatory.",
+            "Return to Seoul by KTX in the evening and check into a hotel in Insadong."
+          ]
+        },
+        {
+          "day": 7,
+          "title": "Day 7: Insadong Souvenirs and Departure",
+          "activities": [
+            "Breakfast at a traditional tea house in Insadong.",
+            "Shop for souvenirs along Insadong-gil (hanji paper, ceramics, and snacks).",
+            "Visit Jogyesa Temple for a peaceful farewell.",
+            "Lunch at a Korean vegan restaurant in Insadong.",
+            "Take the AREX train to Incheon International Airport for departure."
+          ]
+        }
+      ],
+      "created_at": "2026-09-11T00:24:06.340152"
+    },
+    {
+      "id": "1072ef48-2d40-4dfe-88da-e142a58f56b3",
+      "destination": "Australia ",
+      "start_date": "2026-10-10",
+      "end_date": "2026-10-15",
+      "travelers": 1,
+      "budget": "100000",
+      "interests": [
+        "Beaches"
+      ],
+      "days": [
+        {
+          "day": 1,
+          "title": "Day 1: Arrival in Sydney & Bondi Beach Introduction",
+          "activities": [
+            "Arrive at Sydney Kingsford Smith Airport, take a taxi or rideshare to your hotel in the Bondi Junction area (approx. 30 min, AUD 60-80).",
+            "Check in and freshen up, then head straight to Bondi Beach for a leisurely stroll along the iconic crescent-shaped shoreline.",
+            "Enjoy a late lunch at Speedo's Café or the Bondi Trattoria, overlooking the beach, with fresh seafood and a flat white.",
+            "Walk the Bondi to Bronte coastal path (easy 2.5 km), taking in dramatic cliff views, rock pools, and possibly spotting migrating whales (October is peak season).",
+            "Dinner at Sean's Panaroma (Bondi) for modern Australian cuisine, then relax at your accommodation."
+          ]
+        },
+        {
+          "day": 2,
+          "title": "Day 2: Manly & Northern Beaches Adventure",
+          "activities": [
+            "Take a scenic ferry from Circular Quay to Manly (30 min), enjoying harbour views of the Opera House and Harbour Bridge.",
+            "Spend the morning at Manly Beach, watching surfers and walking the Manly to Shelly Beach coastal path.",
+            "Lunch at The Pantry Manly or a beachside fish and chips shop, followed by a swim at Shelly Beach (sheltered and great for snorkeling).",
+            "Afternoon: hike the North Head Sanctuary loop for panoramic views of Sydney Harbour and the Pacific, spotting native wildlife like bandicoots.",
+            "Return to Manly for a sunset drink at Hotel Steyne, then ferry back to the city and dine in The Rocks at a historic pub like The Lord Nelson Brewery."
+          ]
+        },
+        {
+          "day": 3,
+          "title": "Day 3: Palm Beach & Barrenjoey Lighthouse",
+          "activities": [
+            "Rent a car or take a bus from the city to Palm Beach (approx. 1.5 hours), Sydney's northernmost beach known for its golden sand and wealthy holiday homes.",
+            "Hike the short but steep trail to Barrenjoey Lighthouse for 360-degree views of Pittwater, Broken Bay, and the Pacific Ocean.",
+            "Relax on Palm Beach's quiet southern end or take a dip at the patrolled area; October water is around 19°C.",
+            "Lunch at The Boathouse Palm Beach, a stylish waterfront café famous for its fresh seafood and rosé.",
+            "On the way back, stop at Whale Beach or Avalon Beach for a sunset swim, then return to the city for dinner in Surry Hills (try Porteño for Argentine-Australian fare)."
+          ]
+        },
+        {
+          "day": 4,
+          "title": "Day 4: Royal National Park & Cronulla Beaches",
+          "activities": [
+            "Drive or take a train to Cronulla (45 min from Central), then ferry across Port Hacking to Bundeena, gateway to Royal National Park.",
+            "Hike the Wedding Cake Rock and Marley Beach trails (moderate 8-10 km return), passing dramatic coastal cliffs and secluded beaches.",
+            "Picnic lunch at Wattamolla Beach, a lagoon and waterfall that opens to the sea—perfect for swimming and snorkeling.",
+            "Afternoon: relax at Garie Beach or Era Beach, both patrolled and popular with surfers; keep an eye out for sea eagles.",
+            "Return to Cronulla for a sunset walk along the Esplanade, then dinner at a beachfront restaurant like Sealevel, known for its seafood platter."
+          ]
+        },
+        {
+          "day": 5,
+          "title": "Day 5: Central Coast & Terrigal Beach",
+          "activities": [
+            "Take a train from Central to Gosford (1.5 hours), then a bus or taxi to Terrigal, a laid-back beach town on the Central Coast.",
+            "Start with a coffee and breakfast at The Skillion Lookout, then walk the short trail for views over Terrigal Haven and the Pacific.",
+            "Spend the morning swimming and sunbathing at Terrigal Beach, or try stand-up paddleboarding (rentals available).",
+            "Lunch at The Cowrie or Yellowtail, both offering fresh local seafood with ocean views.",
+            "Afternoon: visit The Entrance to see the daily pelican feeding (3:30 pm) and explore the coastal lagoon, then return to Sydney for a farewell dinner in Darling Harbour."
+          ]
+        },
+        {
+          "day": 6,
+          "title": "Day 6: Relaxed Departure & Last Beach Moments",
+          "activities": [
+            "Enjoy a final breakfast at a beachside café in Coogee or Clovelly, soaking in the morning sun.",
+            "Take a gentle walk along the Coogee to Clovelly coastal path, spotting the Clovelly Bowling Club and the ocean baths.",
+            "Visit the historic Wylie's Baths in Coogee for a therapeutic sea bath (open 7 am–4 pm) and a light snack.",
+            "Pack up and check out of your hotel, then head to the airport (allow 1 hour for traffic).",
+            "Depart from Sydney Kingsford Smith Airport, with memories of Australia's best beaches."
+          ]
+        }
+      ],
+      "created_at": "2026-09-11T10:02:31.562905"
+    },
+    {
+      "id": "7554891e-786b-476b-a578-58a7a530e531",
+      "destination": "Paris",
+      "start_date": "2026-10-10",
+      "end_date": "2026-10-15",
+      "travelers": 1,
+      "budget": "1,00,000",
+      "interests": [
+        "Museums",
+        "Art",
+        "Adventure"
+      ],
+      "days": [
+        {
+          "day": 1,
+          "title": "Day 1: Arrival and Historic Heart",
+          "activities": [
+            "Arrive at Charles de Gaulle Airport, take RER B train to central Paris, and check into a budget-friendly hostel or hotel in the Latin Quarter.",
+            "Start with a self-guided walking tour of Île de la Cité: visit Notre-Dame Cathedral (exterior), Sainte-Chapelle with its stunning stained glass, and the Conciergerie.",
+            "Enjoy a late lunch of classic French onion soup and a croque monsieur at a traditional brasserie near Place Dauphine.",
+            "Explore the Shakespeare and Company bookstore and browse the art vendors along the Seine at the Bouquinistes.",
+            "End the day with a sunset stroll through the Luxembourg Gardens and dinner in the Latin Quarter (try a falafel on Rue des Rosiers or a crêperie)."
+          ]
+        },
+        {
+          "day": 2,
+          "title": "Day 2: Louvre and Palais-Royal Art Immersion",
+          "activities": [
+            "Arrive early at the Louvre Museum to see the Mona Lisa, Winged Victory, and Egyptian antiquities; pre-book a timed ticket to skip the line.",
+            "Take a mid-morning coffee break at Café Marly overlooking the Louvre pyramid.",
+            "Explore the Palais-Royal gardens, the Buren columns, and the quirky boutiques in the Galerie de Valois (including vintage poster shops).",
+            "Visit the Musée des Arts Décoratifs for its fashion and design collections (optional, if time allows).",
+            "Dinner at a historic restaurant like Le Grand Véfour (budget alternative: L'Ardoise) and an evening walk through the illuminated Tuileries Garden."
+          ]
+        },
+        {
+          "day": 3,
+          "title": "Day 3: Montmartre and Adventure in the Sky",
+          "activities": [
+            "Climb the 300 steps to the Sacré-Cœur Basilica for panoramic views of Paris, then explore the artists' square of Place du Tertre.",
+            "Visit the Musée de Montmartre to see works by Toulouse-Lautrec and Renoir, and learn about the bohemian history of the neighborhood.",
+            "Enjoy a picnic lunch with fresh baguette, cheese, and wine from local shops at the base of the hill.",
+            "Embark on an adventurous zipline experience at Parc de la Villette (or a treetop adventure course at Bois de Vincennes) for an adrenaline rush.",
+            "Return to Montmartre for a dinner of moules-frites at a cozy bistro and watch the street performers near Place des Abbesses."
+          ]
+        },
+        {
+          "day": 4,
+          "title": "Day 4: Orsay, Rodin, and Seine Adventure",
+          "activities": [
+            "Start at the Musée d'Orsay to admire Impressionist masterpieces by Monet, Van Gogh, and Degas in a converted railway station.",
+            "Walk across the Seine to the Musée Rodin and explore its sculpture garden featuring 'The Thinker' and 'The Gates of Hell'.",
+            "Have lunch at a crêperie in the Saint-Germain-des-Prés neighborhood, then browse the art galleries on Rue de Seine.",
+            "Take an adventurous electric boat ride (self-drive) along the Seine, passing under historic bridges and spotting landmarks from the water.",
+            "Dinner in the lively Rue Mouffetard area, followed by a visit to a hidden jazz cave for live music."
+          ]
+        },
+        {
+          "day": 5,
+          "title": "Day 5: Versailles Day Trip and Outdoor Adventure",
+          "activities": [
+            "Take the RER C train to Versailles and explore the Palace of Versailles, including the Hall of Mirrors and Royal Apartments (book tickets in advance).",
+            "Rent a bike or golf cart to explore the vast Gardens of Versailles, including the Grand Canal and Marie Antoinette's Hamlet.",
+            "Enjoy a picnic lunch in the gardens or a quick meal at a nearby bistro.",
+            "Return to Paris and head to the Bois de Boulogne for an adventurous paddleboat ride on Lac Inférieur or a segway tour along the park's trails.",
+            "Dinner in the Batignolles neighborhood, known for its local vibe and innovative small restaurants."
+          ]
+        },
+        {
+          "day": 6,
+          "title": "Day 6: Modern Art and Departure Prep",
+          "activities": [
+            "Visit the Centre Pompidou for its modern and contemporary art collections, including works by Picasso and Kandinsky, and enjoy the rooftop view.",
+            "Explore the Marais district: visit the Musée Picasso, the Victor Hugo House, and stroll through the historic Place des Vosges.",
+            "Have a final lunch of falafel or a hearty quiche in the Marais, then pick up last-minute souvenirs like macarons from a patisserie.",
+            "If time permits, take a short adventure walk along the Promenade Plantée (Coulée verte René-Dumont), an elevated park on a former railway viaduct.",
+            "Head to the airport via RER B or Roissybus, allowing at least 3 hours before your flight for check-in and security."
+          ]
+        }
+      ],
+      "created_at": "2026-09-11T10:22:46.423113"
+    }
+  ],
+  "documents": [
+    {
+      "id": "5da6215c-98a5-4365-8e77-4af58c4030ea",
+      "filename": "Singapore.pdf",
+      "stored_filename": "5da6215c-98a5-4365-8e77-4af58c4030ea_Singapore.pdf",
+      "file_path": "D:\\Bonvoyage\\backend\\uploads\\5da6215c-98a5-4365-8e77-4af58c4030ea_Singapore.pdf",
+      "file_type": ".pdf",
+      "size": 3029,
+      "chunks": [
+        {
+          "chunk_id": 0,
+          "text": "Bonvoyage Sample Travel Booking Confirmation FLIGHT DETAILS Airline: SkyWings Airlines Flight Number: SW 482 Booking Reference: BVG7X29K Departure: Chennai (MAA) - 14 November 2026, 06:45 AM Arrival: Singapore (SIN) - 14 November 2026, 12:20 PM Terminal: Departure Terminal 4, Gate B12 Baggage Allowance: 25 kg check-in, 7 kg cabin RETURN FLIGHT Flight Number: SW 483 Departure: Singapore (SIN) - 21 November 2026, 09:10 PM Arrival: Chennai (MAA) - 22 November 2026, 11:05 PM HOTEL RESERVATION Hotel Name: Marina Bay Comfort Suites Check-in: 14 November 2026, 3:00 PM Check-out: 21 November 2026, 11:00 AM Confirmation Number: MBC-556231 Room Type: Deluxe King Room, Sea View Address: 12 Marina Bay Drive, Singapore 018956 VISA INFORMATION Visa Type: Singapore e-Visa (Tourist) Visa Number: SGV-2026-88213 Validity: Single entry, 30 days from arrival EMERGENCY CONTACT Travel Insurance Provider: SafeTrip Global Policy Number: STG-4471902 24-Hour Helpline: +65 6221 4488"
+        }
+      ],
+      "created_at": "2026-09-11T10:23:30.862404"
+    }
+  ],
+  "users": [],
+  "chat_history": [
+    {
+      "id": "1e9dd1d2-c9ed-4160-89fb-178b60bfdead",
+      "session_id": null,
+      "trip_id": null,
+      "question": "Hi",
+      "answer": "Hi! 👋 I'm Bonvoyage, your AI travel assistant. I'm here to help you plan trips, explore destinations, and answer travel-related questions for **any country or place in the world**.\n\nHere's what I can help you with:\n\n- 🌍 **Destination ideas** – anywhere from Iceland to Indonesia, Peru to the Philippines\n- 📅 **Trip planning** – itineraries, best times to visit, trip length\n- 💰 **Budgeting** – typical costs, money-saving tips\n- 🛂 **Practical logistics** – visas, vaccinations, transport, safety\n- 🍜 **Local tips** – food, culture, etiquette, hidden gems\n- 🎒 **Packing & prep** – what to bring, what to expect\n\nA couple of quick notes:\n- Some details (visa rules, entry requirements, prices, opening hours) **change frequently** — always verify with official sources before booking.\n- The more you tell me, the better I can help: **where you're going (or thinking of going), when, for how long, your budget, and your travel style.**\n\nSo — what's on your mind? 😊\nAre you dreaming about a specific destination, or just looking for inspiration?",
+      "type": "GENERAL",
+      "created_at": "2026-09-10T23:56:41.169274"
+    },
+    {
+      "id": "efda9d34-a06b-4cef-b348-dbdb5e31bb66",
+      "session_id": null,
+      "trip_id": null,
+      "question": "Im planning to go for korea",
+      "answer": "Planning a trip to Korea sounds exciting! To give you the most useful advice, could you tell me a bit more about your plans? For example:\n\n- **Which Korea?** South Korea (most common for tourists) or North Korea (very restricted; essentially not open to general tourism)?\n- **When** are you planning to go, and for **how long**?\n- **Where** do you want to visit (Seoul, Busan, Jeju, Gyeongju, etc.)?\n- **What kind of trip** — sightseeing, food, K-culture, hiking, shopping, business?\n\nIn the meantime, here's a practical overview for **South Korea**:\n\n## Entry & Documents\n- **Passport** valid at least 6 months beyond your stay.\n- **Visa**: Many nationalities (US, EU, UK, Canada, Australia, etc.) can enter visa-free for short stays (usually 90 days, sometimes 30–180 depending on country). Rules change — **verify with the Korean embassy or the official K-ETA site before booking.**\n- **K-ETA** (Korea Electronic Travel Authorization): Required for some visa-free travelers. Whether you need it depends on your nationality and current policy — **check the official K-ETA website** (k-eta.go.kr), as requirements and exemptions have changed over time.\n\n## Best Times to Visit\n- **Spring (April–May)**: Cherry blossoms, mild weather — very popular.\n- **Autumn (September–November)**: Crisp air, fall foliage — arguably the best season.\n- **Summer (June–August)**: Hot, humid, rainy season (장마) in late June–July; typhoon risk.\n- **Winter (December–February)**: Cold and dry; great for skiing and winter festivals.\n\n## Money & Payments\n- Currency: **Korean Won (KRW)**.\n- Korea is highly **card-friendly** — even small shops take cards. Still, carry some cash for markets and small vendors.\n- **T-money card** for subway, buses, and taxis — buy at convenience stores or subway stations.\n\n## Getting Around\n- **Subway**: Excellent in Seoul and Busan; signage in English.\n- **KTX / SRT trains**: Fast intercity travel (Seoul–Busan ~2.5 hrs).\n- **Taxis**: Metered, affordable; Kakao Taxi app is useful.\n- **Airport transfers**: AREX train from Incheon (ICN) to Seoul is fast and cheap.\n\n## Connectivity\n- **SIM cards / eSIMs** and **pocket WiFi** are easy to rent at airports or buy online in advance.\n- Korea has some of the fastest internet in the world.\n\n## Food & Culture Tips\n- Tipping is **not customary**.\n- Remove shoes when entering homes and some traditional restaurants.\n- Try: kimchi, bibimbap, Korean BBQ, tteokbokki, street food in Myeongdong or Gwangjang Market.\n- Learn a few phrases: *annyeonghaseyo* (hello), *gamsahamnida* (thank you).\n\n## Apps to Download\n- **Naver Map** or **KakaoMap** (Google Maps works poorly in Korea)\n- **KakaoTaxi**, **KakaoTalk**\n- **Papago** (translation)\n- **Subway Korea** (metro navigation)\n\n## Safety\n- South Korea is generally very safe, with low crime rates.\n- Emergency numbers: **112** (police), **119** (fire/ambulance), **1330** (Korea Travel Hotline, English support).\n\n## Before You Book\nAlways **verify current details** on:\n- Visa/K-ETA requirements (embassy or k-eta.go.kr)\n- COVID or health entry rules (if any remain)\n- Seasonal events and public holidays (e.g., Chuseok, Lunar New Year — many businesses close)\n\n---\n\nIf you tell me your **nationality, travel dates, and interests**, I can put together a more tailored itinerary and budget. Where in Korea are you hoping to go?",
+      "type": "GENERAL",
+      "created_at": "2026-09-10T23:57:26.262681"
+    },
+    {
+      "id": "544c3b06-004e-4cfc-b930-87d1ea3f6e93",
+      "session_id": null,
+      "trip_id": null,
+      "question": "\"What's my flight number?\"",
+      "answer": "I found the following information in your uploaded documents:\n\nBonvoyage Sample Travel Booking Confirmation FLIGHT DETAILS Airline: SkyWings Airlines Flight Number: SW 482 Booking Reference: BVG7X29K Departure: Chennai (MAA) - 14 November 2026, 06:45 AM Arrival: Singapore (SIN) - 14 November 2026, 12:20 PM Terminal: Departure Terminal 4, Gate B12 Baggage Allowance: 25 kg check-in, 7 kg cabin RETURN FLIGHT Flight Number: SW 483 Departure: Singapore (SIN) - 21 November 2026, 09:10 PM Arrival: Chennai (MAA) - 22 November 2026, 11:05 PM HOTEL RESERVATION Hotel Name: Marina Bay Comfort Suites Check-in: 14 November 2026, 3:00 PM Check-out: 21 November 2026, 11:00 AM Confirmation Number: MBC-556231 Room Type: Deluxe King Room, Sea View Address: 12 Marina Bay Drive, Singapore 018956 VISA INFORMATION Visa Type: Singapore e-Visa (Tourist) Visa Number: SGV-2026-88213 Validity: Single entry, 30 days from arrival EMERGENCY CONTACT Travel Insurance Provider: SafeTrip Global Policy Number: STG-4471902 24-Hour Helpline: +65 6221 4488",
+      "type": "DOCUMENT",
+      "created_at": "2026-09-11T00:32:25.431304"
+    },
+    {
+      "id": "dc330d90-ba80-4bb7-baf1-c6891584d409",
+      "session_id": null,
+      "trip_id": null,
+      "question": "what my booking reference number?",
+      "answer": "I found the following information in your uploaded documents:\n\nBonvoyage Sample Travel Booking Confirmation FLIGHT DETAILS Airline: SkyWings Airlines Flight Number: SW 482 Booking Reference: BVG7X29K Departure: Chennai (MAA) - 14 November 2026, 06:45 AM Arrival: Singapore (SIN) - 14 November 2026, 12:20 PM Terminal: Departure Terminal 4, Gate B12 Baggage Allowance: 25 kg check-in, 7 kg cabin RETURN FLIGHT Flight Number: SW 483 Departure: Singapore (SIN) - 21 November 2026, 09:10 PM Arrival: Chennai (MAA) - 22 November 2026, 11:05 PM HOTEL RESERVATION Hotel Name: Marina Bay Comfort Suites Check-in: 14 November 2026, 3:00 PM Check-out: 21 November 2026, 11:00 AM Confirmation Number: MBC-556231 Room Type: Deluxe King Room, Sea View Address: 12 Marina Bay Drive, Singapore 018956 VISA INFORMATION Visa Type: Singapore e-Visa (Tourist) Visa Number: SGV-2026-88213 Validity: Single entry, 30 days from arrival EMERGENCY CONTACT Travel Insurance Provider: SafeTrip Global Policy Number: STG-4471902 24-Hour Helpline: +65 6221 4488",
+      "type": "DOCUMENT",
+      "created_at": "2026-09-11T10:23:57.336164"
+    },
+    {
+      "id": "c3efb24d-292c-46c2-b62b-1c562806b6cd",
+      "session_id": null,
+      "trip_id": null,
+      "question": "what is the best time to visit japan?",
+      "answer": "The best time to visit Japan really depends on what you want out of your trip, since each season offers a very different experience.\n\n**Most popular times**\n\n- **Spring (late March–early April): Cherry blossom season.** This is the single most famous time to visit, with mild weather and *sakura* blooming across the country. It's also the most crowded and expensive. Note that the bloom moves north over several weeks (earlier in Tokyo/Kyoto, later in Hokkaido), so timing matters.\n- **Autumn (October–November): Fall foliage and comfortable weather.** Many travelers consider this the best all-around season—pleasant temperatures, clear skies, and brilliant autumn colors. Also busy, but slightly less frantic than spring.\n\n**Other seasons**\n\n- **Summer (June–August):** Hot and humid, with a rainy season (*tsuyu*) in June–early July. August is peak domestic holiday time (Obon), so it's crowded and pricey. Upside: festivals, fireworks, and hiking in the mountains/Hokkaido, which stays cooler.\n- **Winter (December–February):** Cold but often clear and dry. Great for skiing/snowboarding (especially Hokkaido and the Japanese Alps), fewer crowds in cities, and lower prices outside the New Year holiday. Some rural areas and mountain roads see heavy snow.\n\n**Rough rule of thumb**\n\n- **Best overall weather + scenery:** Late March–April and October–November.\n- **Best value / fewer crowds:** Late January–February (outside ski resorts and New Year) and May–early June.\n- **Avoid if you dislike crowds/heat:** Golden Week (late April–early May), Obon (mid-August), and New Year.\n\n**Practical tips**\n\n- Prices and crowds spike during cherry blossom season, Golden Week, Obon, and New Year—book flights and hotels well in advance.\n- Weather patterns and bloom forecasts shift year to year, so check current forecasts and any entry/travel advisories before booking.\n\nIf you tell me your interests (food, hiking, skiing, festivals, budget) and roughly how long you have, I can suggest a more specific window and itinerary.",
+      "type": "GENERAL",
+      "created_at": "2026-09-11T10:24:36.942130"
+    }
+  ],
+  "sessions": []
+}

@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+python-dotenv
+python-multipart
+pydantic
+sqlalchemy
+psycopg2-binary
+pypdf
+chromadb
+langchain
+langchain-community
+langchain-openai
+openai
